@@ -1,15 +1,40 @@
 import "server-only";
 import crypto from "crypto";
 import { readAdminAccount } from "@/lib/db";
+import { getMongoUri } from "@/lib/mongo";
 
-const EPHEMERAL_SECRET = crypto.randomBytes(32).toString("hex");
+declare global {
+  var __portfolioSessionFallbackSecret: string | undefined;
+}
+
 const TOKEN_TTL_MS = 1000 * 60 * 60 * 12; // 12 hours
 
 const rateBuckets = new Map<string, { count: number; resetAt: number }>();
 
 function getSigningSecret(): string {
   const envSecret = process.env.SESSION_SECRET?.trim();
-  return envSecret && envSecret.length >= 16 ? envSecret : EPHEMERAL_SECRET;
+  if (envSecret && envSecret.length >= 16) {
+    return envSecret;
+  }
+
+  // Derive a stable, deployment-unique secret across all serverless instances
+  // from server-only env vars when SESSION_SECRET is not set.
+  const mongoUri = getMongoUri();
+  const envPass = process.env.ADMIN_PASSWORD?.trim() ?? "";
+  if (mongoUri || envPass) {
+    return crypto
+      .createHmac("sha256", "portfolio-session-signing-v1")
+      .update(`${mongoUri ?? ""}\0${envPass}`)
+      .digest("hex");
+  }
+
+  // Local-only fallback shared across Next.js route bundles via globalThis.
+  if (!globalThis.__portfolioSessionFallbackSecret) {
+    globalThis.__portfolioSessionFallbackSecret = crypto
+      .randomBytes(32)
+      .toString("hex");
+  }
+  return globalThis.__portfolioSessionFallbackSecret;
 }
 
 export function getEnvAdminConfig(): { username: string; password: string } | null {
