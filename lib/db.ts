@@ -349,7 +349,7 @@ export async function readContent(existingProjects?: WebProject[]): Promise<Cont
       };
       await col.replaceOne(
         { _id: "site" },
-        { _id: "site", ...seeded },
+        { categories: seeded.categories, settings: seeded.settings },
         { upsert: true }
       );
       return seeded;
@@ -382,7 +382,7 @@ export async function writeContent(content: ContentStore) {
     const col = db.collection<MongoContentDoc>("content");
     await col.replaceOne(
       { _id: "site" },
-      { _id: "site", categories: content.categories, settings: content.settings },
+      { categories: content.categories, settings: content.settings },
       { upsert: true }
     );
     return;
@@ -457,12 +457,18 @@ export async function readAdminAccount(): Promise<StoredAdminAccount | null> {
     // Seed initial hashed admin account from data/db/admin.json if present
     const localSeed = await readJsonFile<StoredAdminAccount | null>(ADMIN_FILE, null);
     if (localSeed && localSeed.username && localSeed.passwordHash && localSeed.salt) {
+      const cleanSeed: StoredAdminAccount = {
+        username: localSeed.username,
+        salt: localSeed.salt,
+        passwordHash: localSeed.passwordHash,
+        createdAt: localSeed.createdAt,
+      };
       await col.replaceOne(
         { _id: "primary" },
-        { _id: "primary", ...localSeed },
+        cleanSeed,
         { upsert: true }
       );
-      return localSeed;
+      return cleanSeed;
     }
     return null;
   }
@@ -476,9 +482,15 @@ export async function writeAdminAccount(account: StoredAdminAccount) {
   if (isMongoConfigured()) {
     const db = await getMongoDb();
     const col = db.collection<MongoAdminDoc>("admin");
+    const cleanAccount: StoredAdminAccount = {
+      username: account.username,
+      salt: account.salt,
+      passwordHash: account.passwordHash,
+      createdAt: account.createdAt,
+    };
     await col.replaceOne(
       { _id: "primary" },
-      { _id: "primary", ...account },
+      cleanAccount,
       { upsert: true }
     );
     return;
