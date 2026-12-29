@@ -1,0 +1,26 @@
+[
+  {
+    "id": "6a21702c59c0f",
+    "name": "Interactive web design",
+    "title": "Animated Login Experience",
+    "description": "A beautiful, modern login page featuring smooth sliding animations and a premium aesthetic. Crafted using pure HTML, CSS, and JavaScript for a high-end user authentication journey.",
+    "link": "https://sliding-animation-login.netlify.app/",
+    "tags": ["HTML", "CSS", "JS"],
+    "categoryId": "460fe97246ce4b77f4858a2f6b7308b8",
+    "image": "/uploads/1780576722_391033e429c75afb.optimized.webp",
+    "video": "/uploads/1780576722_3fa0a41336124096.mp4",
+    "createdAt": "2026-06-04 14:31:40"
+  },
+  {
+    "id": "bd66a933b93e3288f7c2d23db614d5ca",
+    "name": "Interactive web design",
+    "title": "Admin Panel",
+    "description": "Beautiful clean admin panel with customize theme.",
+    "link": "https://adminpanelbyhussain.netlify.app",
+    "tags": ["HTML", "CSS", "JS"],
+    "categoryId": "d7a61674c8faba324ded199ab1ce1d1d",
+    "image": "/uploads/7e33cf8f8a7457ee1bf642b996af464c.optimized.webp",
+    "video": "/uploads/ad77f82b595bdc92febb44c8d67e54bc.mp4",
+    "createdAt": "2026-09-20 11:58:03"
+  }
+]
