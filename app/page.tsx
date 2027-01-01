@@ -5,15 +5,40 @@ import WorkSection from "@/components/WorkSection";
 import SkillsConsole from "@/components/SkillsConsole";
 import HomeSections from "@/components/HomeSections";
 import Footer from "@/components/Footer";
+import JsonLd from "@/components/JsonLd";
 import { readPortfolioStore } from "@/lib/db";
+import {
+  DEFAULT_SEO_DESCRIPTION,
+  DEFAULT_SEO_TITLE,
+  LEGACY_DEFAULT_HOME_DESCRIPTION,
+  LEGACY_DEFAULT_HOME_TITLE,
+  buildHomePageSchema,
+  buildPageMetadata,
+} from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
   const { settings } = await readPortfolioStore();
+  const title =
+    !settings.homeTitle || settings.homeTitle === LEGACY_DEFAULT_HOME_TITLE
+      ? DEFAULT_SEO_TITLE
+      : settings.homeTitle;
+  const description =
+    !settings.homeDescription ||
+    settings.homeDescription === LEGACY_DEFAULT_HOME_DESCRIPTION
+      ? DEFAULT_SEO_DESCRIPTION
+      : settings.homeDescription;
+
   return {
-    title: settings.homeTitle,
-    description: settings.homeDescription,
+    ...buildPageMetadata({
+      title,
+      description,
+      path: "/",
+    }),
+    title: {
+      absolute: title,
+    },
   };
 }
 
@@ -26,6 +51,8 @@ export default async function HomePage() {
 
   return (
     <main className="home-main">
+      <JsonLd data={buildHomePageSchema(featuredProjects)} />
+
       {/* 1. Fixed keyboard frame-sequence hero (stays pinned behind) */}
       <HeroSequence />
 

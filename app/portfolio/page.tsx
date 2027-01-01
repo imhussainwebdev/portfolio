@@ -1,22 +1,52 @@
 import type { Metadata } from "next";
 import PortfolioClient from "@/components/PortfolioClient";
 import Footer from "@/components/Footer";
+import JsonLd from "@/components/JsonLd";
 import { readPortfolioStore } from "@/lib/db";
+import { buildPageMetadata, buildPortfolioPageSchema } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
-  title: "Projects — Hussain Portfolio",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Projects & Portfolio — Web, SaaS & Mobile Work",
   description:
-    "Explore web, desktop, and mobile projects built by Hussain Ahmed.",
-};
+    "Explore live full-stack web apps, Next.js & MERN SaaS platforms, Flutter mobile apps, interactive UI designs, and custom admin panels built by Hussain Ahmed.",
+  path: "/portfolio",
+  keywords: [
+    "Hussain Ahmed Projects",
+    "Hussain Portfolio Projects",
+    "Full-Stack Web Projects",
+    "Next.js Portfolio",
+    "MERN Stack Projects",
+    "Interactive Web Design",
+    "Admin Panel UI",
+    "Software Engineer Work Samples",
+  ],
+});
 
-export default async function PortfolioPage() {
-  const { projects, categories } = await readPortfolioStore();
+export default async function PortfolioPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ q?: string }>;
+}) {
+  const [{ projects, categories }, resolvedSearchParams] = await Promise.all([
+    readPortfolioStore(),
+    searchParams ? searchParams : Promise.resolve<{ q?: string }>({}),
+  ]);
+
+  const initialQuery =
+    typeof resolvedSearchParams?.q === "string"
+      ? resolvedSearchParams.q.trim().slice(0, 200)
+      : "";
 
   return (
     <main className="subpage-main">
-      <PortfolioClient projects={projects} categories={categories} />
+      <JsonLd data={buildPortfolioPageSchema(projects, categories)} />
+      <PortfolioClient
+        projects={projects}
+        categories={categories}
+        initialQuery={initialQuery}
+      />
       <Footer />
     </main>
   );
