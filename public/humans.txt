@@ -1,0 +1,11 @@
+/* TEAM */
+Developer & Software Engineer: Hussain Ahmed
+Handle: ihussainwebdev
+Contact: ihussainwebdev@gmail.com
+Site: https://ihussain.vercel.app
+GitHub: https://github.com/ihussainwebdev
+Location: Karachi, Pakistan
+
+/* SITE */
+Standards: HTML5, CSS3, TypeScript, Schema.org JSON-LD, OpenGraph, llms.txt
+Software: Next.js, React, Tailwind CSS, MongoDB

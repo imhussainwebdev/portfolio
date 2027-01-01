@@ -60,7 +60,7 @@ export const DEFAULT_CV_DATA: CvData = {
     "ihussainwebdev@gmail.com",
     "+92 3342622606",
     "Karachi, Pakistan",
-    "hussain.vercel.app",
+    "ihussain.vercel.app",
     "github.com/ihussainwebdev",
   ],
   educationTitle: "Diploma in Software Engineering",
@@ -136,9 +136,9 @@ export const DEFAULT_CV_DATA: CvData = {
 };
 
 export const DEFAULT_SITE_SETTINGS: SiteSettings = {
-  homeTitle: "Hussain — Precision Engineered Systems",
+  homeTitle: "Hussain Ahmed — Full-Stack Web Developer & Software Engineer",
   homeDescription:
-    "Full-stack developer crafting high-performance, interactive web experiences, precision interfaces, and scalable systems.",
+    "Official portfolio of Hussain Ahmed — Full-Stack Web Developer (Next.js, React, MERN Stack, PHP/MySQL) & Flutter Software Engineer from Karachi, Pakistan. Explore live SaaS, POS, web & mobile projects.",
   portfolioIntro:
     "Discover curated works, interactive builds, and web experiences crafted with precision.",
   featuredIds: ["6a21702c59c0f", "bd66a933b93e3288f7c2d23db614d5ca"],

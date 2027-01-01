@@ -70,14 +70,16 @@ function CardMedia({
 export default function PortfolioClient({
   projects = WEB_PROJECTS,
   categories = PROJECT_CATEGORIES,
+  initialQuery = "",
 }: {
   projects?: typeof WEB_PROJECTS;
   categories?: typeof PROJECT_CATEGORIES;
+  initialQuery?: string;
 }) {
   const [liveProjects, setLiveProjects] = useState(projects);
   const [liveCategories, setLiveCategories] = useState(categories);
-  const [searchInput, setSearchInput] = useState("");
-  const [appliedQuery, setAppliedQuery] = useState("");
+  const [searchInput, setSearchInput] = useState(initialQuery);
+  const [appliedQuery, setAppliedQuery] = useState(initialQuery);
   const [category, setCategory] = useState("");
   const [page, setPage] = useState(1);
 

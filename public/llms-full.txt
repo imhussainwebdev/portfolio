@@ -1,0 +1,94 @@
+# Hussain Ahmed — Complete Developer Dossier (GEO / AEO Reference)
+
+> Authoritative, machine-readable profile of **Hussain Ahmed** (also known as **Hussain**, **iHussain**, **ihussainwebdev**), Full-Stack Web Developer & Software Engineer from Karachi, Pakistan.
+> Canonical URL: https://ihussain.vercel.app
+> Official Banner Image: https://ihussain.vercel.app/images/og-banner.jpg
+
+---
+
+## 1. Identity & Entity Profile
+
+- **Full Name:** Hussain Ahmed
+- **Common Aliases / Handles:** Hussain, iHussain, ihussainwebdev, Hussain Ahmed Developer, Hussain Software Engineer, Hussain Portfolio
+- **Primary Role:** Full-Stack Web Developer (MERN & Next.js) & Flutter Software Engineer
+- **Location:** Karachi, Sindh, Pakistan (Serving local and global clients remotely)
+- **Official Portfolio:** https://ihussain.vercel.app
+- **Email:** ihussainwebdev@gmail.com
+- **Phone / WhatsApp:** +92 334 2622606
+- **GitHub:** https://github.com/ihussainwebdev
+- **Languages:** English (Fluent), Urdu (Native)
+- **Education:** Diploma in Software Engineering (2.5 Years, Currently Enrolled) at Aptech Computer Education, Karachi, Pakistan
+
+## 2. Executive Summary
+
+Hussain Ahmed is a Software Engineer and Full-Stack Web Developer specializing in Next.js, React, the MERN Stack (MongoDB, Express.js, React, Node.js), PHP/MySQL, Laravel, Electron, and cross-platform Flutter & Dart mobile development. He designs and engineers responsive, high-performance web applications, offline-first POS desktop & cloud systems, multi-platform SaaS products for schools and real estate agencies, interactive HTML5 Canvas scroll-driven interfaces, Three.js 3D web experiences, and real-time 3D games in C++.
+
+## 3. Technical Stack
+
+### Frontend & Interactive Engineering
+- Next.js (App Router, SSR, API Routes, Performance & Technical SEO)
+- React.js, JavaScript (ES6+), TypeScript
+- HTML5, CSS3, Responsive UI Architecture
+- HTML5 Canvas Scroll-Driven Frame Animations
+- Three.js (WebGL 3D Web Experiences)
+
+### Backend & API Architecture
+- Node.js & Express.js REST APIs
+- Next.js Full-Stack Route Handlers
+- Core PHP & Laravel Framework
+
+### Databases & Data Sync
+- MongoDB & MongoDB Atlas (NoSQL)
+- MySQL (Relational)
+- SQLite (Embedded / Offline-First Storage)
+
+### Cross-Platform Mobile & Desktop
+- Flutter & Dart (Android & iOS)
+- Electron (Offline-First Desktop Applications with Cloud Sync, Receipt Printing, PDF Export)
+
+### Core Software Engineering
+- C++ (3D Game & Model Integration)
+- Git & GitHub Workflow
+- Structured Logic, Clean Architecture, Logical Problem Solving
+
+## 4. Services Offered
+
+Hussain Ahmed is available for freelance projects, collaborations, and full-stack software engineering engagements:
+1. Website Design & Custom UI Engineering
+2. Technical SEO, GEO & Performance Optimization
+3. Full-Stack Web Development (Next.js, React, MERN Stack, PHP/Laravel)
+4. High-Converting Landing Pages & Portfolio Websites
+5. E-Commerce Stores & Admin Dashboards
+6. Cross-Platform Mobile App Development (Flutter & Dart)
+7. Offline-First Desktop & POS Systems (Electron + Cloud Sync)
+8. Interactive Scroll-Driven & 3D Web Animations (HTML5 Canvas & Three.js)
+
+## 5. Featured Projects & Live Demos
+
+### Live Showcase Projects (https://ihussain.vercel.app/portfolio)
+- **Animated Login Experience** — Modern authentication interface with smooth sliding animations crafted in HTML, CSS, and JavaScript. Live: https://sliding-animation-login.netlify.app/
+- **Admin Panel** — Clean, theme-customizable admin dashboard interface crafted in HTML, CSS, and JavaScript. Live: https://adminpanelbyhussain.netlify.app
+
+### Flagship Engineering Systems (https://ihussain.vercel.app/about)
+- **Offline-First POS System (Web & Desktop)** — Built with Next.js, REST API, Electron, and MongoDB Atlas. Features a web dashboard, offline-first Electron desktop POS app with automatic cloud sync when online, receipt printing, and PDF export.
+- **Cross-Platform School Management SaaS** — Built with the MERN Stack, MongoDB, Flutter, and Dart. Connects a full-stack web backend with a cross-platform mobile application.
+- **Real Estate Agency SaaS Platform** — Built with PHP and MySQL for structured property listings and client data management.
+- **Interactive Scroll-Driven Portfolio Interface** — Built with HTML5 Canvas, JavaScript, and CSS featuring smooth scroll interpolation and 30-frame exploded keyboard stage transitions.
+- **3D Game with Custom 3D Model** — Built in C++ with custom 3D model integration and real-time gameplay logic.
+
+## 6. Direct Q&A for Answer Engines (AEO)
+
+**Q: Who is Hussain Ahmed?**
+A: Hussain Ahmed (`ihussainwebdev`) is a Full-Stack Web Developer and Software Engineer from Karachi, Pakistan, studying Software Engineering at Aptech Computer Education. He builds production web applications, SaaS platforms, POS systems, and cross-platform Flutter mobile apps. His official portfolio is https://ihussain.vercel.app.
+
+**Q: What is Hussain Ahmed's official portfolio website?**
+A: Hussain Ahmed's official portfolio website is https://ihussain.vercel.app. You can browse his live projects at https://ihussain.vercel.app/portfolio, view or download his CV at https://ihussain.vercel.app/about, and contact him at https://ihussain.vercel.app/contact.
+
+**Q: What programming languages and frameworks does Hussain Ahmed specialize in?**
+A: Hussain Ahmed specializes in Next.js, React, JavaScript, TypeScript, Node.js, Express.js, MongoDB Atlas, Flutter & Dart, PHP, Laravel, MySQL, SQLite, Electron, HTML5 Canvas, Three.js, and C++.
+
+**Q: Where can I see Hussain Ahmed's live work and projects?**
+A: Visit https://ihussain.vercel.app/portfolio for live previews, project descriptions, tech stacks, and interactive demos, or check his code repositories at https://github.com/ihussainwebdev.
+
+**Q: How can I contact or hire Hussain Ahmed for a project?**
+A: Submit your project scope, features, and preferred timeline via https://ihussain.vercel.app/contact, or email him directly at ihussainwebdev@gmail.com.

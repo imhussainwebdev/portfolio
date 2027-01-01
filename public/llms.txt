@@ -1,0 +1,35 @@
+# Hussain Ahmed — Full-Stack Web Developer & Software Engineer
+
+> Official portfolio of **Hussain Ahmed** (`ihussainwebdev` / `iHussain`), a Full-Stack Web Developer (Next.js, React, MERN Stack, PHP/MySQL) and cross-platform Flutter & Dart Software Engineer based in Karachi, Pakistan.
+
+- **Official Website:** https://ihussain.vercel.app
+- **Preview Banner:** https://ihussain.vercel.app/images/og-banner.jpg
+- **Email:** ihussainwebdev@gmail.com
+- **Phone:** +92 334 2622606
+- **Location:** Karachi, Sindh, Pakistan (Available worldwide for remote work)
+- **GitHub:** https://github.com/ihussainwebdev
+- **Education:** Diploma in Software Engineering — Aptech Computer Education, Karachi
+
+## Core Pages
+- [Home & Interactive Portfolio](https://ihussain.vercel.app/): Interactive HTML5 Canvas scroll-sequence showcase, featured projects, technical skills console, services, pricing tiers, and FAQ.
+- [Projects & Live Demos](https://ihussain.vercel.app/portfolio): Searchable catalog of web applications, interactive UI designs, and custom admin panels with live preview links.
+- [About Me & Interactive CV](https://ihussain.vercel.app/about): Software engineering dossier, technical skills, education, flagship systems, and downloadable PDF resume.
+- [Contact & Project Inquiries](https://ihussain.vercel.app/contact): Direct inquiry form for hiring Hussain Ahmed for websites, SaaS platforms, mobile apps, or custom software.
+- [Downloadable CV (PDF)](https://ihussain.vercel.app/cv/Hussain_Ahmed_CV.pdf): Official resume of Hussain Ahmed.
+
+## Primary Expertise
+- **Frontend:** Next.js (App Router), React.js, JavaScript (ES6+), TypeScript, HTML5 Canvas animations, CSS3, Three.js (WebGL 3D)
+- **Backend:** Node.js, Express.js, Next.js API Routes, REST APIs, Core PHP, Laravel
+- **Databases:** MongoDB Atlas, MySQL, SQLite
+- **Mobile & Desktop:** Flutter & Dart (iOS & Android), Electron (offline-first desktop apps with cloud sync)
+- **Systems & 3D:** C++ 3D game development with custom 3D model integration
+
+## Flagship Systems Built
+- **Offline-First POS System (Web & Desktop):** Next.js dashboard + REST API + MongoDB Atlas paired with an offline-first Electron desktop client featuring automatic cloud sync, receipt printing, and PDF export.
+- **Cross-Platform School Management SaaS:** MERN Stack & MongoDB backend paired with a cross-platform Flutter & Dart mobile application.
+- **Real Estate Agency SaaS Platform:** PHP & MySQL web application for structured property and client management.
+- **Interactive Scroll-Driven Portfolio Interface:** High-frame-rate HTML5 Canvas scroll-sequence experience with smooth interpolation.
+- **3D Game with Custom 3D Model:** C++ real-time 3D game integrating custom 3D model assets and gameplay logic.
+
+## Complete AI Dossier
+- [Full Knowledge Base (llms-full.txt)](https://ihussain.vercel.app/llms-full.txt): Detailed biography, Q&A answers for answer engines, full project summaries, and service offerings.
